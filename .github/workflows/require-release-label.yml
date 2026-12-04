@@ -13,4 +13,4 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: jcwearn/workflows/.github/workflows/require-release-label.yaml@e1cc176411dffc046fdbdef9d3262333ea1b0e64 # v1.9.1
+    uses: jcwearn/workflows/.github/workflows/require-release-label.yaml@29f333fce6bf9f0ac061d2f791841bda5b71b231 # v1.9.2
