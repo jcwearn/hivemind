@@ -29,4 +29,4 @@ jobs:
     # Renovate keeps this digest current and the comment naming its exact
     # release. Never `# v1`: it goes stale at the next workflows release and
     # fails zizmor's ref-version-mismatch audit.
-    uses: jcwearn/workflows/.github/workflows/go-ci.yaml@8280878c02f619b420fa36e4f6a583291a2d53ad # v1.9.4
+    uses: jcwearn/workflows/.github/workflows/go-ci.yaml@f9d11cbdc670c87b0a156587705ad04fa6268c00 # v1.9.5
